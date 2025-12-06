@@ -1,0 +1,100 @@
+.unauthorized-container {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #ff6b6b20 0%, #ff8e5320 100%);
+}
+
+.unauthorized-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+  width: 100%;
+  padding: 3rem;
+  text-align: center;
+}
+
+.unauthorized-icon {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+}
+
+.unauthorized-card h1 {
+  color: #ff6b6b;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.unauthorized-message {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.user-info-box {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+  text-align: left;
+}
+
+.user-info-box h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.user-info-box .info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: white;
+  border-radius: 8px;
+}
+
+.user-info-box .info-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.user-info-box .info-value {
+  color: #333;
+}
+
+.unauthorized-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.help-text {
+  padding-top: 2rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.help-text p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+  .unauthorized-card {
+    padding: 2rem;
+  }
+  
+  .unauthorized-card h1 {
+    font-size: 2rem;
+  }
+  
+  .unauthorized-actions {
+    flex-direction: column;
+  }
+}
